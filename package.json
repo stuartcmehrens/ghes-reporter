@@ -1,0 +1,28 @@
+{
+  "name": "ghes-reporter",
+  "version": "1.0.0",
+  "description": "GitHub Enterprise Server contributor reporting tool",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "bin": {
+    "ghes-reporter": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": ["github", "enterprise", "contributors", "reporting"],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "octokit": "^5.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

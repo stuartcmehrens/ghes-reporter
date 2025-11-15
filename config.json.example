@@ -1,0 +1,6 @@
+{
+  "ghesUrl": "https://github.yourcompany.com",
+  "ghesToken": "ghp_your_token_here",
+  "outputDir": "./output"
+}
+
